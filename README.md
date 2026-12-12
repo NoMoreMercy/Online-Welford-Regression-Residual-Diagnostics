@@ -74,7 +74,7 @@ Online-Welford-Regression-Residual-Diagnostics/
 ├── dataset.csv                                              # Input dataset (Anscombe's Quartet, Dataset I)
 ├── results.csv                                              # Exported predictions, residuals, and flags
 ├── Anscombe_data_plot.png                                   # Side-by-side regression & residual scatter plot
-├── Online Welford Regression and Residual Diagnostics.pdf   # Full math derivations, history, and proofs
+├── Online_Welford_Regression_and_Residual_Diagnostics.pdf   # Full math derivations, history, and proofs
 ├── LICENSE                                                  # MIT License
 └── README.md                                                # Project documentation
 ```
