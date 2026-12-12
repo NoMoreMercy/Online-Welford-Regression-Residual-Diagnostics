@@ -28,14 +28,12 @@ int main(int argc, char* argv[]) {
 
     string line;
     while (getline(in, line)) {
-        // Turn commas into spaces so istringstream can read x and y
         replace(line.begin(), line.end(), ',', ' ');
         istringstream ss(line);
 
         double x = 0.0;
         double y = 0.0;
         if (!(ss >> x >> y)) {
-            // Skips headers like "x,y" or blank lines automatically
             continue;
         }
 
