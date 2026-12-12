@@ -4,7 +4,7 @@ A lightweight, single-pass Ordinary Least Squares (OLS) linear regression and re
 
 Instead of loading entire datasets into memory or running naive two-pass textbook formulas that suffer from floating-point catastrophic cancellation, this engine updates sample means and corrected sums of squares incrementally in $O(1)$ auxiliary memory using Welford-style online recurrences.
 
-> **Technical Companion:** For the historical context behind B. P. Welford's 1962 method, step-by-step algebraic derivations, and proofs, see the [Technical Companion PDF](Online%20Welford%20Regression%20and%20Residual%20Diagnostics.pdf).
+> **Technical Companion:** For the historical context behind B. P. Welford's 1962 method, step-by-step algebraic derivations, and proofs, see the [Technical Companion PDF](Online_Welford_Regression_and_Residual_Diagnostics.pdf).
 
 ---
 
